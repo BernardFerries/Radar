@@ -24,6 +24,14 @@
       "type": "citation",
       "texte": "Test évènement",
       "lien": ""
+    },
+    {
+      "date": "",
+      "lieu": "autre",
+      "intervenant": "",
+      "type": "citation",
+      "texte": "Nouveau test depuis smartphone",
+      "lien": ""
     }
   ],
   "point_de_vue": {
