@@ -4,12 +4,27 @@
   "intitule": "Créer et rénover les trottoirs (Cousse, En Poutet, Troubadours,…)",
   "statut": "en-cours",
   "source": "Profession de foi 2026",
+  "planning_budget": null,
   "chronologie": [
     {
       "date": "2026-06-26",
       "lieu": "autre",
+      "intervenant": "",
       "type": "fait",
-      "texte": "Création de 13 places de stationnement chemin d'En Poutet (riverains invités à une réunion).\nQuartier Troubadours : sujet non abordé"
+      "texte": "Création de 13 places de stationnement chemin d'En Poutet (riverains invités à une réunion).\nQuartier Troubadours : sujet non abordé",
+      "lien": ""
+    },
+    {
+      "date": "",
+      "lieu": "autre",
+      "intervenant": "",
+      "type": "fait",
+      "texte": "Création de 13 places de stationnement chemin d'en Poutet  : en cours",
+      "lien": ""
     }
-  ]
+  ],
+  "point_de_vue": {
+    "texte": "La création des places de parking chemin d'en Poutet donne lieu à la destruction d'un certain nombre d'arbres dont certains sont remarquables.",
+    "date": "2026-11-30"
+  }
 }
