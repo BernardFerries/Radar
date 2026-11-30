@@ -16,26 +16,7 @@
       "type": "citation",
       "texte": "chronologie financière :\n1) création de la plaine des sports,\n2) dégagement des terrains de foot et tennis du centre ville, fonds pour autres projets\n3) création du pole multimodal",
       "lien": ""
-    },
-    {
-      "date": "2026-11-25",
-      "lieu": "autre",
-      "intervenant": "",
-      "type": "citation",
-      "texte": "Test évènement",
-      "lien": ""
-    },
-    {
-      "date": "",
-      "lieu": "autre",
-      "intervenant": "",
-      "type": "citation",
-      "texte": "Nouveau test depuis smartphone",
-      "lien": ""
     }
   ],
-  "point_de_vue": {
-    "texte": "Test de modification",
-    "date": "2026-11-25"
-  }
+  "point_de_vue": null
 }
