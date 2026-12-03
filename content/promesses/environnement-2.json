@@ -5,15 +5,6 @@
   "statut": "non-engagee",
   "source": "Profession de foi 2026",
   "planning_budget": null,
-  "chronologie": [
-    {
-      "date": "2026-12-02",
-      "lieu": "presse",
-      "intervenant": "",
-      "type": "citation",
-      "texte": "Essai de citation presse",
-      "lien": ""
-    }
-  ],
+  "chronologie": [],
   "point_de_vue": null
 }
