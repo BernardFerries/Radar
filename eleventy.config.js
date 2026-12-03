@@ -5,7 +5,7 @@ import { compteThematique } from "./lib/statuts.js";
 export default function (eleventyConfig) {
   // Provides the `renderContent` filter used for the point de vue Markdown.
   eleventyConfig.addPlugin(EleventyRenderPlugin);
-  // Templates write root-relative URLs; this rewrites them under pathPrefix (GitHub Pages serves /Radar/).
+  // Templates write root-relative URLs; this rewrites them under pathPrefix (needed only when served under a project path such as /Radar/).
   eleventyConfig.addPlugin(HtmlBasePlugin);
   eleventyConfig.addFilter("dateFr", formatDateFr);
   eleventyConfig.addFilter("eventSummary", eventSummary);
