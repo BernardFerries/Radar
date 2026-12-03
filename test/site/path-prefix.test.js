@@ -1,4 +1,4 @@
-// GitHub Pages serves the site under /Radar/: root-relative links must carry the prefix.
+// Without the custom domain, GitHub Pages serves the site under /Radar/: root-relative links must carry the prefix.
 process.env.ELEVENTY_PATH_PREFIX = "/Radar/";
 
 import { test } from "node:test";

@@ -25,10 +25,8 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
+      # Served at the root by the custom domain; set ELEVENTY_PATH_PREFIX: /<repo>/ here if it is ever removed.
       - run: npm run build
-        env:
-          # Project pages are served under /<repo>/.
-          ELEVENTY_PATH_PREFIX: /Radar/
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site

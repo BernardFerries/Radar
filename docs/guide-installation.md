@@ -21,7 +21,7 @@ Le code est publié dans le dépôt **public** <https://github.com/BernardFerrie
 
 ## 2. L'hébergement GitHub Pages
 
-Le site est construit et publié par le workflow `.github/workflows/pages.yml` à chaque commit sur `main`, donc à chaque enregistrement dans l'interface d'édition. Adresse : <https://bernardferries.github.io/Radar/> (déjà renseignée dans `site_url`).
+Le site est construit et publié par le workflow `.github/workflows/pages.yml` à chaque commit sur `main`, donc à chaque enregistrement dans l'interface d'édition. Adresse : <https://radar.escalquensnouveaucap.org/> (domaine personnalisé, voir § 5 ; déjà renseignée dans `site_url`).
 
 **Activation, une seule fois, par le propriétaire du dépôt** (le droit d'écriture ne suffit pas) : dans le dépôt, *Settings → Pages*, choisir comme source « GitHub Actions ». Documentation : <https://docs.github.com/fr/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site>. Relancer ensuite le workflow « Publication GitHub Pages » depuis l'onglet *Actions* (bouton « Run workflow »), ou attendre le prochain commit.
 
@@ -44,9 +44,11 @@ Test : ouvrez `/admin/` et connectez-vous avec GitHub.
 
 Ajoutez chaque membre comme collaborateur du dépôt, avec le droit d'écriture. Documentation : <https://docs.github.com/fr/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-access-to-your-personal-repositories/inviting-collaborators-to-a-personal-repository> (pour une organisation : <https://docs.github.com/fr/organizations>). Chacun accepte l'invitation reçue par e-mail, puis suit le [guide de l'éditeur](guide-editeur.md).
 
-## 5. Domaine personnalisé (facultatif)
+## 5. Domaine personnalisé
 
-Suivez la documentation GitHub Pages : <https://docs.github.com/fr/pages/configuring-a-custom-domain-for-your-github-pages-site>. Avec un domaine, le site n'est plus servi sous `/Radar/` : retirez `ELEVENTY_PATH_PREFIX` du workflow `pages.yml` (personne développeuse), puis mettez à jour `site_url` dans `infra.json` et `ALLOWED_DOMAINS` du Worker d'authentification.
+En place : `radar.escalquensnouveaucap.org` ; `pages.yml` construit donc le site à la racine. Documentation : <https://docs.github.com/fr/pages/configuring-a-custom-domain-for-your-github-pages-site>.
+
+Avec un domaine, le site n'est plus servi sous `/Radar/`. Pour changer de domaine ou revenir à l'adresse `github.io`, mettez à jour ensemble `site_url` dans `infra.json`, `ELEVENTY_PATH_PREFIX` dans `pages.yml` (à remettre à `/Radar/` sans domaine, personne développeuse) et `ALLOWED_DOMAINS` du Worker d'authentification. Un test vérifie que les deux premiers concordent.
 
 ## Tester en local, sans compte
 
