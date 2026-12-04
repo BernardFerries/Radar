@@ -4,10 +4,7 @@
   "intitule": "Accompagner l'arrivée du métro avec le Pôle multimodal (parkings, covoiturage,…)",
   "statut": "non-engagee",
   "source": "Profession de foi 2026",
-  "planning_budget": {
-    "resume": "Budget prévu : 2 000 000 €",
-    "lien": "/documents/plannings-et-budgets.pdf"
-  },
+  "planning_budget": null,
   "chronologie": [
     {
       "date": "2026-04-27",
