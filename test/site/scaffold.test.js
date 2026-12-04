@@ -12,12 +12,17 @@ test("home page has the site identity, menu and legal link", async () => {
     "par Nouveau Cap",
     "Les 31 promesses",
     "Thématiques",
-    "Planning &amp; budgets",
     "La démarche",
     'href="/mentions-legales/"',
   ]) {
     assert.ok(html.includes(text), `missing: ${text}`);
   }
+});
+
+// The link is hidden for now; an HTML comment would still ship it in the page source.
+test("the menu has no Planning & budgets link", async () => {
+  const nav = (await buildSite()).get("/").match(/<nav aria-label="Navigation principale">[\s\S]*?<\/nav>/)[0];
+  assert.ok(!nav.includes("plannings-et-budgets.pdf"), nav);
 });
 
 test("footer carries the contact from reglages", async () => {
