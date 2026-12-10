@@ -4,7 +4,10 @@
   "intitule": "Créer une place centrale arborée et une halle lauragaise",
   "statut": "non-engagee",
   "source": "Profession de foi 2026",
-  "planning_budget": null,
+  "planning_budget": {
+    "resume": "",
+    "lien": "/documents/plannings-et-budgets.pdf"
+  },
   "chronologie": [],
   "point_de_vue": null
 }
