@@ -4,12 +4,27 @@
   "intitule": "Développer le marché et des commerces de proximité",
   "statut": "en-cours",
   "source": "Profession de foi 2026",
+  "planning_budget": null,
   "chronologie": [
     {
       "date": "2026-08-31",
       "lieu": "commission",
+      "intervenant": "",
       "type": "fait",
-      "texte": "Commission marché du 31/08\nProposition de la nouvelle grille des tarifs en très forte augmentation (droits de place + électricité)\nAvis défavorable du syndicat des marchés de Haute-Garonne\nDécision en attente"
+      "texte": "Commission marché du 31/08\nProposition de la nouvelle grille des tarifs en très forte augmentation (droits de place + électricité)\nAvis défavorable du syndicat des marchés de Haute-Garonne\nDécision en attente",
+      "lien": ""
+    },
+    {
+      "date": "2026-12-10",
+      "lieu": "conseil-municipal",
+      "intervenant": "",
+      "type": "fait",
+      "texte": "La municipalité a voté l'augmentation des tarifs du marché. \nLes conseillers de l'opposition ont voté contre.",
+      "lien": ""
     }
-  ]
+  ],
+  "point_de_vue": {
+    "texte": "Monsieur le Maire, chers collègues,\n\nVous nous proposez ce soir une forte hausse des tarifs du marché. D'abord prévue d'un seul coup, elle est finalement étalée sur deux ans pour les abonnés : le mètre passera de 0,60€ à 0,80€ en 2027, puis à 1€ en 2028. Et dès 2027, les forfaits électriques s'envolent : +50% pour les abonnés, de 24€ à 36€ par trimestre, et +100% pour les volants, de 3€ à 6€ par branchement.\n\nOn comprend tout-à-fait que les coûts de la commune augmentent avec l'inflation, les factures d'électricité ou encore le nettoyage. Mais on regrette ce rattrapage brutal après n'avoir rien fait pendant tout le mandat précédent. Surtout, cette décision pose deux vrais problèmes : la qualité de notre marché et son accès pour tous.\n\nD'abord, sur la qualité : en discutant sur le terrain, des commerçants historiques, connus pour la qualité de leurs produits, m'ont confié qu'ils se poseraient la question de quitter le marché face à des hausses répétées et sans vision. On entend en coulisses qu'il y aurait une liste d'attente pour prendre leur place. Mais risquer de voir partir les piliers de notre marché pour les remplacer par d'autres commerçants dont on ne connait pas la qualité, c'est un vrai danger pour notre commune.\nEnsuite, sur l'aspect social : aujourd'hui, le marché d'Escalquens est déjà vu comme un marché cher, qui met de côté les habitants les plus modestes. En augmentant les frais des commerçants, ces coûts vont forcément se retrouver sur le prix des produits. Ce sont donc les Escalquinois qui vont payer la note.",
+    "date": "2026-12-11"
+  }
 }
